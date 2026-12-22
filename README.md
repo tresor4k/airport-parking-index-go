@@ -15,7 +15,7 @@ for _, s := range parkingindex.PriceStats("BRU") {
 ```
 
 No network access: the snapshot is compiled in (`go:embed`). `GeneratedAt()` gives its date; the module is re-tagged
-when a new monthly snapshot is published. The dataset, its method and field dictionary:
+when a new edition is published. The dataset, its method and field dictionary:
 https://github.com/tresor4k/airport-parking-index
 
 Licences: code MIT ([LICENSE](LICENSE)); embedded data CC BY 4.0 — credit "Park & Keep" with a link to the data page.
